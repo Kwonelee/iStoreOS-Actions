@@ -5,16 +5,16 @@ on:
       build_version:
         description: "1、请选择构建版本"
         required: true
-        default: '20261106'
+        default: '20261127'
         type: choice
         options:
+          - '20261127'
           - '20261106'
           - '20261030'
           - '20261023'
           - '20260924'
           - '20260911'
           - '20260731'
-          - '20260703'
       network_settings:
         description: "2、请选择初始网络配置"
         required: true
