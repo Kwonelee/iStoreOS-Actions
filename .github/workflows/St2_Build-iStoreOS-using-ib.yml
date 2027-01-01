@@ -78,7 +78,9 @@ on:
           - kylin3399
           - lckfb-tspi
           - lckfb-tspi-3m
+          - lckfb-tspi-4m
           - leez
+          - linkfog-ala2
           - lubancat-1
           - lubancat-2
           - lubancat-3
@@ -153,6 +155,7 @@ on:
           - s905l3b-ip103h
           - s905l3b-m302a
           - s905l3b-rg020et-ca
+          - s905l3b-ty1612
           - s905l3b-unt403a
           - s905lb-ipbs9505
           - s905lb-q96-mini
@@ -162,6 +165,7 @@ on:
           - s905w-w95
           - s905w-x96-mini
           - s905w-x96w
+          - s905w2-x98mini
           - s905x
           - s905x-b860h
           - s905x-nexbox-a95x
@@ -195,6 +199,7 @@ on:
           - s905x3-x96air
           - s905x3-x96air-gb
           - s905x3-x96max
+          - s905x3-x96max-plus2-ai
           - s912
           - s912-h96pro-plus
           - s912-m8s-pro
@@ -212,6 +217,7 @@ on:
           - s922x-ct2000
           - s922x-gtking
           - s922x-gtkingpro-h
+          - s922x-minix-u22xj
           - s922x-odroid-n2
           - s922x-oes-plus
           - s922x-reva
@@ -300,7 +306,7 @@ on:
           - dhcp
 
 env:
-  VERSION: 25.12.6
+  VERSION: 25.12.7
 
 jobs:
   build:
